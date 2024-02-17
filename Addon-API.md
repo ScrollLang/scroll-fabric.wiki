@@ -8,7 +8,7 @@ import com.skriptlang.scroll.ScrollAddon;
 public class ExampleAddon extends ScrollAddon {
 
 	protected ExampleAddon() {
-		super("Example");
+		super("Example"); // Addon name
 	}
 
 	@Override
